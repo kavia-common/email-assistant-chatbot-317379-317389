@@ -1,0 +1,4 @@
+{
+    "command": "source venv/bin/activate && pip install -r requirements.txt",
+    "working_directory": "/home/kavia/workspace/code-generation/email-assistant-chatbot-317379-317389/gmail_ai_assistant_backend"
+}
